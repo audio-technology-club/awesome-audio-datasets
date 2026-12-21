@@ -38,6 +38,7 @@ Maintained by [ATC Research](https://github.com/audio-technology-club).
 
 ## Benchmarks and challenges
 
+- [AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench) - English caller recordings and scripts for testing when voice agents search and how soon they answer correctly. Custom non-commercial research terms apply.
 - [DCASE datasets](https://github.com/DCASE-REPO/dcase_datalist) - Dataset index for acoustic-scene and sound-event research.
 - [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) - Speech recognition evaluation recipes and leaderboard resources.
 
